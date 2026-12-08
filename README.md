@@ -8,3 +8,5 @@ Correlation_all_experiments_rate.R plots the viral decay, from MPN calculations,
 Summary_26.20.xlsx is the excel file containing the fluorescence data used in 26_10_final_script_rate.R and Correlation_all_experiments_rate.R. The format of the excel files from the two other experiment is identical. 
 
 26.10_virus_read.xlsx shows you the format of the data used to calculate the MPN in the Infected_community.R. Again, excel files for the two other experiments have the same structure
+
+26.10_inactivation.xlsx is the excel file containing thew MPN results of the first experiment (i.e. the output from Infected_community.R). 
