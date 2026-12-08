@@ -4,3 +4,7 @@
 Infected_community.R calculates the MPN concentrations from the microplates reads at the microscope.
 
 Correlation_all_experiments_rate.R plots the viral decay, from MPN calculations, in log scale over the AMC release rate from the peptide decay assay data. 
+
+Summary_26.20.xlsx is the excel file containing the fluorescence data used in 26_10_final_script_rate.R and Correlation_all_experiments_rate.R. The format of the excel files from the two other experiment is identical. 
+
+26.10_virus_read.xlsx shows you the format of the data used to calculate the MPN in the Infected_community.R. Again, excel files for the two other experiments have the same structure
